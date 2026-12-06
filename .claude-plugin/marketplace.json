@@ -1,0 +1,21 @@
+{
+  "name": "imranhsayed-skills",
+  "owner": {
+    "name": "Imran Sayed"
+  },
+  "metadata": {
+    "description": "Claude Code skills for WordPress developers by Imran Sayed (Codeytek).",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "wordpress-skills",
+      "description": "Skills that make Claude Code write secure, standards-compliant WordPress themes, plugins and blocks.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/wordpress-dev"
+      ]
+    }
+  ]
+}
